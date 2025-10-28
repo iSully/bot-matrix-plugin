@@ -64,8 +64,8 @@ import java.util.List;
 @Getter
 @Setter
 @PluginDescriptor(
-		name = "Creator's Kit",
-		description = "A suite of tools for creators",
+		name = "Bot Matrix",
+		description = "A tool built to help visualize bots in the game. S/O to ScreteMonge for building the Creators Kit. You da GOAT.",
 		tags = {"tool", "creator", "content", "kit", "camera", "immersion", "export"}
 )
 public class CreatorsPlugin extends Plugin implements MouseListener {
@@ -168,7 +168,7 @@ public class CreatorsPlugin extends Plugin implements MouseListener {
 		creatorsPanel.initializeGroupDropdown();
 		final BufferedImage icon = ImageUtil.loadImageResource(getClass(), "/panelicon.png");
 		navigationButton = NavigationButton.builder()
-				.tooltip("Creator's Kit")
+				.tooltip("Bot Matrix")
 				.icon(icon)
 				.priority(10)
 				.panel(creatorsPanel)
